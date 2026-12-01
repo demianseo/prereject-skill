@@ -118,9 +118,12 @@ reading your document once. A five-criterion call is about seven sub-agents.
 
 ## Web version
 
-**[prereject.aithor.biz](https://prereject.aithor.biz)** — the same review in a
-browser for people who don't use Claude Code: paste the call, drop in a PDF,
-DOCX, PPTX, HWPX or HWP file, get the report. The web interface and its reports are in Korean.
+**[prereject.aithor.biz](https://prereject.aithor.biz)** — a simpler browser
+version for people who don't use Claude Code: free, no signup, 3 reviews an
+hour. Paste the call, drop in a PDF, DOCX, PPTX, HWPX or HWP file, get the
+report. It is a single-model review, not the panel. Files are parsed in the
+browser; the extracted text goes through the server to the OpenAI API and is
+not stored. The interface and reports are in Korean.
 
 ## License
 

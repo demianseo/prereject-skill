@@ -69,6 +69,14 @@ it only says what to do, rewrite it. Ending in "should", "needs to", "must be
 improved" means rewrite. Leave unknown values as bracket slots such as
 `[actual number]` — never invent numbers. `topFixes` follow the same rule.
 
+**A fix may only state what is true.** Do not assert a fact, role, plan or
+result the submission does not support — put it in a slot instead
+(`[the pricing you will test]`). For eligibility problems, never suggest
+relabeling or rewording to get around a rule (calling a sixth team member an
+"advisor" to fit a five-person limit). Write the compliant version with slots
+(`Our team: [five members and roles]`) and, if the applicant cannot comply,
+say so in `evidence`.
+
 ## Attachments — pages and slides are units of review
 
 If the submission has markers such as `[Page 3]` or `[Slide 5]`, those are
