@@ -1,0 +1,13 @@
+{
+  "name": "prereject",
+  "version": "1.0.0",
+  "description": "Reject your own application before the judges do. A panel of judge sub-agents built for your exact call (grant, hackathon, accelerator, competition), a hunter for the eight reasons applications get cut, an evidence audit, and paste-ready fixes. Free, MIT.",
+  "author": {
+    "name": "AITHOR",
+    "url": "https://prereject.aithor.biz"
+  },
+  "homepage": "https://prereject.aithor.biz",
+  "repository": "https://github.com/demianseo/prereject-skill",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "grant-writing", "hackathon", "accelerator", "pitch-deck", "review", "subagents"]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "prereject",
+  "description": "prereject — pre-review applications against the call before you submit",
+  "owner": {
+    "name": "AITHOR",
+    "url": "https://prereject.aithor.biz"
+  },
+  "plugins": [
+    {
+      "name": "prereject",
+      "source": "./",
+      "description": "Five Claude skills that review a grant, hackathon, accelerator or competition application the way its judges will — and tell you what to paste in before you submit.",
+      "category": "productivity",
+      "homepage": "https://github.com/demianseo/prereject-skill"
+    }
+  ]
+}
