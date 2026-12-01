@@ -339,7 +339,7 @@ LABELS = {
         "codes": {"E1": "Eligibility", "E2": "Wrong register", "E3": "Format / length", "E4": "Missing element",
                   "E5": "Self-defeating sentence", "E6": "Overclaiming", "E7": "Unsupported number", "E8": "Forgettable"},
         "severity": {"high": "serious", "medium": "moderate", "low": "minor"},
-        "footer": "Made with prereject — web version with Claude + GPT cross review: https://prereject.aithor.biz",
+        "footer": "Made with prereject — web version (also reads .hwp): https://prereject.aithor.biz",
     },
     "ko": {
         "title": "prereject 심사 결과",
@@ -362,7 +362,7 @@ LABELS = {
         "codes": {"E1": "지원 자격·조건", "E2": "글의 성격이 안 맞음", "E3": "형식·분량", "E4": "빠진 항목",
                   "E5": "스스로 깎아 먹는 문장", "E6": "안 된 걸 된 것처럼 씀", "E7": "근거 없는 숫자", "E8": "눈에 띄는 점이 없음"},
         "severity": {"high": "심각", "medium": "보통", "low": "가벼움"},
-        "footer": "prereject로 만든 결과입니다 — Claude·GPT 교차 심사 웹 버전: https://prereject.aithor.biz",
+        "footer": "prereject로 만든 결과입니다 — 웹 버전(.hwp도 읽음): https://prereject.aithor.biz",
     },
 }
 

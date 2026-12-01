@@ -112,9 +112,9 @@ reading your document once. A five-criterion call is about seven sub-agents.
   entries scored 88/100 and 92/105 internally and were both cut at the first
   stage. That is why `prereject-ledger` exists.
 - **Read `.hwp`.** Use the web version.
-- **Cross-check with a second model family.** Inside Claude Code every judge is
-  Claude, in separate contexts. The web version runs Claude and GPT side by
-  side and keeps the lower score.
+- **Cross-check with a second model family.** Every judge is Claude, each in
+  its own context. That reduces anchoring between judges; it does not remove
+  blind spots the model family shares.
 
 ## Web version
 

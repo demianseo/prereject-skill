@@ -82,9 +82,8 @@ the rejections with their paste-ready sentences, evidence to prepare, the
 per-criterion table. Then say plainly:
 
 - the score is for fixing the document, not a prediction of the result;
-- the panel is one model family judging in fresh contexts — the web version at
-  https://prereject.aithor.biz adds a second model family (GPT) and keeps
-  the lower score.
+- the panel is one model family (Claude) judging in fresh contexts; it is
+  not a cross-check by a different model.
 
 Offer next steps: apply the fixes and run the panel again, or record the
 prediction with `prereject-ledger` before submitting.

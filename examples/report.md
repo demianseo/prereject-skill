@@ -77,4 +77,4 @@ _found independently by 5 reviewers_
 - **Path to adoption** — What the winning application would have: A winning application states what a farmer pays (a price per sensor or per season), how the unit reaches the farm (a named channel such as a co-op, extension office or irrigation dealer), and shows at least one farmer who has agreed to try or pay. This one has no price, no channel and no paying customer, and admits it does not know its revenue model.
 
 ---
-Made with prereject — web version with Claude + GPT cross review: https://prereject.aithor.biz
+Made with prereject — web version (also reads .hwp): https://prereject.aithor.biz
